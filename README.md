@@ -2,6 +2,27 @@
 
 AI-powered financial analysis assistant that answers CFO questions from Excel data and generates board-ready reports with charts.
 
+---
+
+## 🚀 Demo Video  
+📹 [Watch the Demo](https://drive.google.com/file/d/1nBSYmGFD5H7qID052fPPX3xyNkemaOY9/view?usp=sharing)  
+
+---
+
+## 📂 GitHub Repository  
+🔗 [CFO Chatbot – Source Code](https://github.com/Imama-Kainat/CFO-Chatbot)  
+
+---
+
+## 🌐 Live Application (Deployed Link)  
+🟢 [Try the Chatbot](https://cfo-chatbot-mamainataki.streamlit.app/)  
+
+---
+
+## 🤗 Hugging Face Space  
+🔗 [Hugging Face – CFO Chatbot](https://huggingface.co/spaces/MamaiNataki/CFO-Chatbot)  
+
+
 ## Quick Start
 
 1. **Setup Environment**
